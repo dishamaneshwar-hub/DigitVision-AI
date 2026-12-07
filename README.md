@@ -1,26 +1,18 @@
-# DigitVision AI ✍️
+---
+title: DigitVision AI
+emoji: ✍️
+colorFrom: blue
+colorTo: purple
+sdk: gradio
+sdk_version: 5.23.0
+app_file: app.py
+pinned: false
+---
 
-### Handwritten Digit Recognition Using Deep Learning
+# DigitVision AI
 
-DigitVision AI is a CNN-based handwritten digit recognition project designed to recognize handwritten digits using deep learning.
+CNN handwritten digit recognition with image upload, drawing, multiple separated digits, and a session dashboard.
 
-## Features
-- Upload handwritten digit images
-- Draw digits using an interactive canvas
-- Recognize multiple handwritten digits
-- Display prediction results and confidence scores
-- User-friendly dashboard
+The first startup downloads MNIST and trains the CNN. The measured test accuracy is displayed in the app. It is not a guarantee for every real-world handwriting sample.
 
-## Technologies Used
-- Python
-- CNN (Convolutional Neural Network)
-- TensorFlow / Keras
-- OpenCV
-- Streamlit (if used in this project)
-
-## Project Objective
-To develop an AI-powered system that can identify handwritten digits accurately using a trained deep learning model.
-
-## Author
-Disha Maneshwar
-
+Multiple-digit mode currently handles a single horizontal row of separated digits, not arbitrary full-page form OCR.
